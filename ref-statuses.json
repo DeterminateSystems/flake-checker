@@ -1,14 +1,14 @@
 {
   "nixos-25.11": "unmaintained",
   "nixos-25.11-small": "unmaintained",
-  "nixos-26.05": "stable",
-  "nixos-26.05-small": "stable",
-  "nixos-26.11": "beta",
-  "nixos-26.11-small": "beta",
+  "nixos-26.05": "deprecated",
+  "nixos-26.05-small": "deprecated",
+  "nixos-26.11": "stable",
+  "nixos-26.11-small": "stable",
   "nixos-unstable": "rolling",
   "nixos-unstable-small": "rolling",
   "nixpkgs-25.11-darwin": "unmaintained",
-  "nixpkgs-26.05-darwin": "stable",
-  "nixpkgs-26.11": "beta",
+  "nixpkgs-26.05-darwin": "deprecated",
+  "nixpkgs-26.11": "stable",
   "nixpkgs-unstable": "rolling"
 }
